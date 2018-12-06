@@ -1,8 +1,7 @@
 # Origem e derivação 
 
-Tic Tic Pou com Classes é uma versão alternativa ao Tic Tic Pou original, jogo de roda cuja origem não é conhecida (se você souber de algo, nos avise). O jogo foi apresentado a um grupo de amigos que gostaram tanto do jogo, tanto pela sua simplicidade quanto pela sua dinâmica, que estes foram acrescentando novas ações em complemento as três ações base: Defender, Recarregar e Atacar. Conforme nos desafiamos a botar cada vez mais ações, o jogo começou a ficar muito difícil de acompanhar e então criamos as classes. 
-
-O processo criativo acontece de forma espontânea e colaborativa entre todos que já jogaram o jogo em algum momento e possuem interessem avaliar e contribuir para o refinado do jogo e de suas classes. 
+Tic Tic Pou com Classes é uma versão alternativa ao Tic Tic Pou original, jogo de roda cuja origem não é conhecida (se você souber de algo, nos avise). O jogo foi apresentado a um grupo de amigos que gostaram tanto do jogo, tanto pela sua simplicidade quanto pela sua dinâmica, que estes foram acrescentando novas ações em complemento as três ações base: Defender, Recarregar e Atacar. Conforme nos desafiamos a botar cada vez mais ações, o jogo começou a ficar muito difícil de acompanhar e então criamos as classes.  
+O processo criativo acontece de forma espontânea e colaborativa entre todos que já jogaram o jogo em algum momento e possuem interessem avaliar e contribuir para o refinado do jogo e de suas classes.  
 
 # Tic Tic Pou (jogo base)
 
@@ -11,41 +10,41 @@ O jogo precisa de 3 ou mais jogadores. O limite teórico é 10-12.
 Os jogadores se posicionam de forma a fazer um círculo. 
 
 ## Rotina:
-Durante o jogo todos os jogadores podem usar uma de 3 ações, declarando ela ao mesmo tempo no passo de um ritmo. 
+Durante o jogo todos os jogadores podem usar uma de 3 ações, declarando ela ao mesmo tempo no passo de um ritmo.  
 O ritmo é definido com todos os jogadores batendo simultaneamente as mãos nas pernas. A rotina é: 
  
 [Começo] - [Bate] - [Bate] - [Ação] - [Bate] - [Bate] - [Ação] - [...] 
  
-Quando sobram apenas 2 jogadores (1×1), eles podem continuar jogando ou se declararem ambos vencedores. 
+Quando sobram apenas 2 jogadores (1×1), eles podem continuar jogando ou se declararem ambos vencedores.  
 (Está sendo elaborada uma mecânica de Finalizador para duelos de 1×1) 
 
 ## Ações:
-Defender: o jogador se defende de todos os tiros cruzando seus braços de forma a fazer um X em seu peito 
-Recarregar: o jogador levanta ambas as mãos simbolizando armas e faz o som “Tic Tic”, ganhando 1 bala para atirar. 
-Atirar: o jogador aponta suas mãos simbolizando armas para um alvo e faz o som “Pou!”, gastando uma bala e matando o alvo que estiver sem defender. 
+**Defender:** o jogador se defende de todos os tiros cruzando seus braços de forma a fazer um X em seu peito  
+**Recarregar:** o jogador levanta ambas as mãos simbolizando armas e faz o som “Tic Tic”, ganhando 1 bala para atirar.  
+**Atirar:** o jogador aponta suas mãos simbolizando armas para um alvo e faz o som “Pou!”, gastando uma bala e matando o alvo que estiver sem defender.  
  
-Observações: 
-Só é possível ter uma bala guardada no máximo. 
-Não é necessário atirar na rodada seguinte que recarregou, você pode “guardar” a bala. 
-Todos possuem apenas uma vida; se for atacado enquanto recarrega ou atira, morre. 
-É necessário anunciar o som correspondente a sua ação (menos na Defesa, na qual não há som) 
-Se perder o ritmo ou errar a ação, o jogador é automaticamente eliminado. 
+_Observações: _
+Só é possível ter **uma bala** guardada no máximo.  
+Não é necessário atirar na rodada seguinte que recarregou, você pode “guardar” a bala.  
+Todos possuem apenas uma vida; se for atacado enquanto recarrega ou atira, morre.  
+É necessário anunciar o **som** correspondente a sua ação (menos na Defesa, na qual não há som)  
+Se perder o ritmo ou errar a ação, o jogador é automaticamente eliminado.  
  
-Exemplos:  
-Jogador A atira em Jogador B que defende: jogador B não morre e jogador A perde uma bala. 
-Jogador A atira em Jogador B que recarrega: jogador B morre e jogador A perde uma bala. 
-Jogador A foi atirar no Jogador B, mas falou “Tic Tic” em vez de “Pou!”: jogador A é eliminado 
+_Exemplos:  _
+JogadorA atira em JogadorB que defende: jogadorB não morre e jogadorA perde uma bala.  
+JogadorA atira em JogadorB que recarrega: jogadorB morre e jogadorA perde uma bala.  
+JogadorA foi atirar no JogadorB, mas falou “Tic Tic” em vez de “Pou!”: jogadorA é eliminado  
 
 # Tic Tic Pou – Com Classes.
-Nesta versão os jogadores podem escolher classes antes de começar o jogo. 
-Cada classe possui até 2 ações especiais extras. 
-Todos possuem as três ações básicas: atirar, recarregar e defender. 
+Nesta versão os jogadores podem escolher classes antes de começar o jogo.  
+Cada classe possui até 2 ações especiais extras.  
+Todos possuem as três ações básicas: atirar, recarregar e defender.  
  
 ## As 4 classes base são: 
  
 ### Mago (Explosão) 
-Carregar ação especial: o Mago abre um livro figurativo com as mãos e fala “Abra”. Assim como a bala, só pode ter uma Explosão carregada por vez. 
-Usar ação especial: o Mago faz como se uma explosão caísse dos céus com suas mãos e fala “Kadabra!”, atacando todos os jogadores que não estiverem defendendo.  
+**Carregar ação especial:** o Mago abre um livro figurativo com as mãos e fala “Abra”. Assim como a bala, só pode ter uma Explosão carregada por vez.  
+**Usar ação especial:** o Mago faz como se uma explosão caísse dos céus com suas mãos e fala “Kadabra!”, atacando todos os jogadores que não estiverem defendendo.  
  
 ### Samurai/Espadachim: (Contra-ataque) 
 Carregar ação especial: o Samurai bota as duas mãos do lado esquerdo da cintura como se estivesse pra sacar uma espada e fala “Uh!” 
