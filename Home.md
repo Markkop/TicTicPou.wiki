@@ -87,7 +87,7 @@ A declaração de sua classe antes de começar a partida é a pose acima: um bra
 Uma vez que os jogadores estiverem habituados com as 4 classes básicas, é possível introduzir classes especiais.  
 Continua sendo necessário que se tenha no mínimo 1 de cada classe básica no jogo.  
  
-### :fa-dagger: Assassino: (Apunhalada)
+### Assassino: (Apunhalada)
 O Assassino é a única classe que não possui arma, mas sim uma adaga.  
 O Assassino não pode recarregar (Tic Tic) e atirar (Pou!), mas pode se defender normalmente.  
 Recarregar ação especial: o Assassino afia a sua adaga ao som de “Fshh”  
@@ -114,3 +114,5 @@ O problema é que em duelos os jogadores tendem a ficar mais na defensiva, prolo
 Outro problema é o desequilíbrio no 1×1, como por exemplo ninguém morrer para o Assassino bastando recarregar e atirar em todas as rodadas.  
 Por enquanto estamos com a ideia de que seja necessário recarregar um finalizador por 3 turnos (não necessariamente consecutivos) e ao fim do 3 carregamento, o jogador declara uma ação especial que representa a sua vitória.  
 Exemplos: um Mago invocando um Meteoro, um Padre preparando para Exorcizar alguém, um Samurai dando uma estocada, etc.  
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Este trabalho está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons - Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional</a>.
