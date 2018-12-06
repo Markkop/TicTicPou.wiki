@@ -44,20 +44,20 @@ Todos possuem as três ações básicas: atirar, recarregar e defender.
 ## As 4 classes base são: 
  
 ### Mago (Explosão) 
-**Carregar ação especial:** o Mago abre um livro figurativo com as mãos e fala “Abra”. Assim como a bala, só pode ter uma Explosão carregada por vez.  
-**Usar ação especial:** o Mago faz como se uma explosão caísse dos céus com suas mãos e fala “Kadabra!”, atacando todos os jogadores que não estiverem defendendo.  
+**Carregar ação especial:** o Mago abre um livro figurativo com as mãos e fala **“Abra”**. Assim como a bala, só pode ter uma Explosão carregada por vez.  
+**Usar ação especial:** o Mago faz como se uma explosão caísse dos céus com suas mãos e fala **“Kadabra!”**, atacando todos os jogadores que não estiverem defendendo.  
  
 ### Samurai/Espadachim: (Contra-ataque) 
-**Carregar ação especial:** o Samurai bota as duas mãos do lado esquerdo da cintura como se estivesse pra sacar uma espada e fala “Uh!”  
-**Usar ação especial:** o Samurai puxa a espada da cintura e golpeia o ar ao som de “Katchim!”, refletindo qualquer ataque que receber.  
+**Carregar ação especial:** o Samurai bota as duas mãos do lado esquerdo da cintura como se estivesse pra sacar uma espada e fala **“Uh!”**  
+**Usar ação especial:** o Samurai puxa a espada da cintura e golpeia o ar ao som de **“Katchim!”**, refletindo qualquer ataque que receber.  
  
 ### Padre: (Vida Extra)
-**Carregar ação especial:** o Padre junta suas mãos e reza ao som de “Ohh!”.  
+**Carregar ação especial:** o Padre junta suas mãos e reza ao som de **“Ohh!”.**  
 Se o padre rezar duas vezes, sem precisar ser seguidas, ele ganha uma vida extra. (no máximo 1 vida extra)  
  
 ### Cangaceiro: (Tiro Duplo)
 O Cangaceiro pode ter até **duas balas**, tendo que as carregar normalmente pela ação de recarregar (“Tic Tic”)  
-Ele pode atirar duas vezes com o “Pou!” ou atirar em duas pessoas ao mesmo tempo, mirando com uma mão em cada, gastando as suas duas balas.  
+Ele pode atirar duas vezes com o **“Pou!”** ou atirar em duas pessoas ao mesmo tempo, mirando com uma mão em cada, gastando as suas duas balas.  
  
 ## Preparação: 
 Antes de começar a partida todos os jogadores devem declarar as suas classes, exibindo com suas mãos as ações de recarregar especial:  
@@ -80,7 +80,7 @@ Se o Caganceiro atirar em A e B e A for o Samurai refletindo; o Cangaceiro morre
 Para os jogadores que nunca jogaram Tic Tic Pou – Com Classes antes, estes serão Noviços.  
 Só é possível jogar de Noviço apenas uma vez.  
 O Noviço possui apenas as 3 ações básicas: defender, recarregar e atirar.  
-Mas quando ele atira, ele automaticamente se defende junto, demonstrando visualmente com uma mão mirando em alguém e o outro braço cruzado como se segurasse um escudo.  
+**Mas quando ele atira, ele automaticamente se defende junto**, demonstrando visualmente com uma mão mirando em alguém e o outro braço cruzado como se segurasse um escudo.  
 A declaração de sua classe antes de começar a partida é a pose acima: um braço atirando e o outro cruzado como se segurasse um escudo.  
  
 ## Classes extras: 
@@ -90,8 +90,8 @@ Continua sendo necessário que se tenha no mínimo 1 de cada classe básica no j
 ### Assassino: (Apunhalada)
 O Assassino é a única classe que não possui arma, mas sim uma adaga.  
 O Assassino não pode recarregar (Tic Tic) e atirar (Pou!), mas pode se defender normalmente.  
-Recarregar ação especial: o Assassino afia a sua adaga ao som de “Fshh”  
-Usar ação especial: o Assassino apunhala um dos jogadores ao seu lado ao som de “Krek!”, matando apenas quem estiver defendendo.  
+**Recarregar ação especial:** o Assassino afia a sua adaga ao som de **“Fshh”**  
+**Usar ação especial:** o Assassino apunhala um dos jogadores ao seu lado ao som de **“Krek!”**, matando apenas quem estiver defendendo.  
  
 Se o Assassino apunhalar alguém que esteja recarregando, atirando ou usando ação especial, a pessoa não morre.  
 Se o Assassino apunhalar um Samurai que esteja refletindo, nada acontece (ambos gastam o carregamento, mas continuam vivos)  
@@ -101,8 +101,8 @@ Em teste: o Assassino recupera a sua arma (TicTic e Pou) em combates de 1x1.
  
 ### Pacificador (em fase de testes)
 O Pacificador possui as 3 ações básicas, um carregamento de ação especial e uma ação especial.  
-**Recarregar ação especial:** o Pacificador cruza seus braços para o alto e anuncia "Prepara"  
-**Usar ação especial:** o Pacificador faz um movimento descruzando as mãos abertas e anuncia “Cancela!”.  
+**Recarregar ação especial:** o Pacificador cruza seus braços para o alto e anuncia **"Prepara"**  
+**Usar ação especial:** o Pacificador faz um movimento descruzando as mãos abertas e anuncia **“Cancela!”**.  
  
 Na rodada do Cancela!, todos as ações de todos os jogadores serão anuladas. Caso o Pacificador evite alguma morte, que não a própria, pela sua ação especial, ele ganha uma vida extra (com no máximo uma).  
 Caso o Pacificador seja atacado (tiro e explosão, por exemplo), sua própria ação é anulada (da mesma forma como o Mago) e o jogador eliminado.  
@@ -114,5 +114,3 @@ O problema é que em duelos os jogadores tendem a ficar mais na defensiva, prolo
 Outro problema é o desequilíbrio no 1×1, como por exemplo ninguém morrer para o Assassino bastando recarregar e atirar em todas as rodadas.  
 Por enquanto estamos com a ideia de que seja necessário recarregar um finalizador por 3 turnos (não necessariamente consecutivos) e ao fim do 3 carregamento, o jogador declara uma ação especial que representa a sua vitória.  
 Exemplos: um Mago invocando um Meteoro, um Padre preparando para Exorcizar alguém, um Samurai dando uma estocada, etc.  
-
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Este trabalho está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons - Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional</a>.
