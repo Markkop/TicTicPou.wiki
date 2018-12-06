@@ -8,6 +8,7 @@ O processo criativo acontece de forma espontânea e colaborativa entre todos que
 
 ## Preparação:
 O jogo precisa de 3 ou mais jogadores. O limite teórico é 10-12. 
+
 Os jogadores se posicionam de forma a fazer um círculo. 
 
 ## Rotina:
